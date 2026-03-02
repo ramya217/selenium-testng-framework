@@ -1,0 +1,4 @@
+com\tests\LoginTest.class
+com\tests\ProductsTest.class
+com\utils\CreateTestData.class
+com\tests\BaseTest.class
